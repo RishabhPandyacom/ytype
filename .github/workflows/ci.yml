@@ -1,0 +1,20 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: swift build
+      - name: Build app bundle and disk image
+        run: ./scripts/build.sh --dmg
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Ytype-dmg
+          path: build/*.dmg

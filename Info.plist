@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key>
+	<string>Ytype</string>
+	<key>CFBundleDisplayName</key>
+	<string>Ytype</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.rishabhpandya.ytype</string>
+	<key>CFBundleVersion</key>
+	<string>1.0.0</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.0</string>
+	<key>CFBundleExecutable</key>
+	<string>Ytype</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>26.0</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Ytype listens to your voice so it can type what you say.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Ytype transcribes your speech entirely on-device.</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>© 2026 Rishabh Pandya</string>
+</dict>
+</plist>
